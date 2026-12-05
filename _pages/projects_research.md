@@ -3,7 +3,44 @@ layout: page
 title: Research projects
 permalink: /projects/research/
 nav: false
-nav_order: 0
 ---
 
-This page is being moved over from the current site.
+<div class="pj-rows">
+
+  <div class="pj-row">
+    <img class="pj-img" src="{{ '/assets/img/qfc2-mode1.jpg' | relative_url }}" alt="Simulated optical mode of the TFLN-on-SiN waveguide">
+    <div>
+      <h3 class="pj-t">On-Chip Quantum Frequency Conversion in TFLN-on-SiN Waveguides</h3>
+      <p class="pj-m">SNU, Q-SPIN Lab · with SAIT · 2026</p>
+      <p class="pj-d">Designed an on-chip converter that shifts 780 nm single photons from ⁸⁷Rb atoms to the 1300 nm telecom band with a 1950 nm pump.</p>
+    </div>
+  </div>
+
+  <div class="pj-row">
+    <img class="pj-img" src="{{ '/assets/img/meas-chip.jpg' | relative_url }}" alt="The Si₃N₄ chip on the measurement stage">
+    <div>
+      <h3 class="pj-t">Characterization of SiN Microring Resonators</h3>
+      <p class="pj-m">SNU, Q-SPIN Lab · 2026</p>
+      <p class="pj-d">Measured the transmission of a racetrack resonator and a coupled double ring on the Si₃N₄ chip in the 1550 nm band.</p>
+    </div>
+  </div>
+
+  <div class="pj-row">
+    <img class="pj-img" src="{{ '/assets/img/project-layout.png' | relative_url }}" alt="Layout of the LIGENTEC SiN tape-out chip">
+    <div>
+      <h3 class="pj-t">Design and Simulation of SiN Microring Photon-Pair Sources</h3>
+      <p class="pj-m">KAIST, Q-SPIN Lab · 2026</p>
+      <p class="pj-d">Studied spontaneous four-wave mixing in Si₃N₄ microrings and how ring–bus coupling sets the resonance Q and the pair generation rate.</p>
+    </div>
+  </div>
+
+  <div class="pj-row">
+    <img class="pj-img" src="{{ '/assets/img/project-survey-temp.png' | relative_url }}" alt="Microring light source">
+    <div>
+      <h3 class="pj-t">Survey of Microring Quantum Light Sources: Photon Pairs and Squeezed Light</h3>
+      <p class="pj-m">KAIST, Q-SPIN Lab · 2026</p>
+      <p class="pj-d">Surveyed microring sources of photon pairs and squeezed light, including dual-AMZI-coupled rings for high-purity pairs.</p>
+    </div>
+  </div>
+
+</div>

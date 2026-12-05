@@ -118,3 +118,47 @@ ul.xp-desc li + li {
 .ct-row a {
   overflow-wrap: anywhere;
 }
+
+/* Projects: one project per row, picture on the left. */
+.pj-row {
+  display: flex;
+  gap: 1.4rem;
+  padding: 1.4rem 0;
+  border-top: 1px solid var(--global-divider-color);
+}
+.pj-row:first-child {
+  border-top: 0;
+  padding-top: 0.25rem;
+}
+.pj-img {
+  flex: none;
+  width: 230px;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  background: #f6f7f9;
+  border: 1px solid #e3e6eb;
+  border-radius: 8px;
+}
+.pj-t {
+  font-size: 1.15rem;
+  font-weight: 500;
+  line-height: 1.35;
+  margin: 0 0 0.25rem;
+}
+.pj-m {
+  font-size: 0.9rem;
+  color: var(--global-text-color-light);
+  margin: 0 0 0.5rem;
+}
+.pj-d {
+  margin: 0;
+}
+@media (max-width: 576px) {
+  .pj-row {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+  .pj-img {
+    width: 100%;
+  }
+}

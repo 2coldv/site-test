@@ -7,6 +7,6 @@ dropdown: true
 children:
   - title: Research projects
     permalink: /projects/research/
-  - title: Selected academic projects
+  - title: Academic projects
     permalink: /projects/academic/
 ---

@@ -33,7 +33,7 @@ nav_order: 1
     <div class="xp-body">
       <div class="xp-top"><span class="xp-role">Research Intern</span><span class="xp-when">Dec 2025 – Feb 2026</span></div>
       <h3 class="xp-title">Photonic Integrated Circuit Design and Tape-Out</h3>
-      <p class="xp-org">KAIST, Q-SPIN Lab · <a href="https://chanseunglee.com/LIGENTEC%20CHIP%20TAPE%20OUT.pdf">Chip layout (PDF)</a></p>
+      <p class="xp-org">KAIST, Q-SPIN Lab</p>
       <ul class="xp-desc">
         <li>Designed single, racetrack, and coupled double-ring SiN microresonators for SFWM photon-pair sources in a LIGENTEC MPW tape-out, and simulated their resonance characteristics such as the Q factor.</li>
         <li>Determined the critical-coupling condition for the squeezed-light ring through coupling-gap sweeps.</li>

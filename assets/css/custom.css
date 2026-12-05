@@ -380,5 +380,7 @@ ul.ex-desc li + li {
   }
   .cf-narrow {
     display: block;
+    /* lines the panel letters and the right edge of the plots up with panels a and b */
+    padding: 0 3.1px 0 3.8px;
   }
 }

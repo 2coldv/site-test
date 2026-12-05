@@ -27,7 +27,7 @@ I'm a senior at Kyung Hee University, South Korea, interested in integrated phot
 
 **Kyung Hee University** · Mar 2023 – Feb 2027 (expected)
 
-B.S. in Applied Physics and B.Eng. in Electronic Engineering (double major) · GPA 4.03 / 4.5
+B.S. in Applied Physics and B.Eng. in Electronic Engineering (double major)
 
 Relevant coursework: Semiconductor Engineering · Semiconductor Fabrication · Physical Electronics · Fourier Optics · Electromagnetism · Quantum Mechanics · Experiments for Quantum Information
 

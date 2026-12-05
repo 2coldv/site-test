@@ -366,13 +366,19 @@ ul.ex-desc li + li {
   margin: 0.9rem 0 0;
   color: #30353d;
 }
+.cf-narrow {
+  display: none;
+}
+/* Phones: every panel runs the full width, and the plots switch to the stacked drawing so their type matches panels a and b. */
 @media (max-width: 576px) {
   .cf-grid {
     grid-template-columns: 1fr;
-    gap: 1rem;
+    gap: 0.6rem;
   }
-  .cf-left {
-    max-width: 300px;
-    margin: 0 auto;
+  .cf-wide {
+    display: none;
+  }
+  .cf-narrow {
+    display: block;
   }
 }

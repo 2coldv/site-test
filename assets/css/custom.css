@@ -366,21 +366,14 @@ ul.ex-desc li + li {
   margin: 0.9rem 0 0;
   color: #30353d;
 }
-.cf-narrow {
-  display: none;
-}
-/* Phones: every panel runs the full width, and the plots switch to the stacked drawing so their type matches panels a and b. */
+/* Phones: panels a and b take the full width, and the plots keep their two-row layout, lined up with them. */
 @media (max-width: 576px) {
   .cf-grid {
     grid-template-columns: 1fr;
     gap: 0.6rem;
   }
   .cf-wide {
-    display: none;
-  }
-  .cf-narrow {
-    display: block;
-    /* lines the panel letters and the right edge of the plots up with panels a and b */
-    padding: 0 3.1px 0 3.8px;
+    /* puts the panel letters and the right edge of the plots on the same lines as panels a and b */
+    padding: 0 6.8px 0 0.8px;
   }
 }

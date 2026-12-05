@@ -33,45 +33,58 @@
   flex-basis: 100%;
 }
 
-/* Experience: logo on the left, role / dates / title / place / summary on the right. */
+/* Experience: logo tile with role and dates beside it; title and summary run the full width below. */
 .ex-item {
-  display: flex;
-  gap: 1.25rem;
-  padding: 1.4rem 0;
+  padding: 1.5rem 0;
   border-top: 1px solid var(--global-divider-color);
 }
 .ex-item:first-child {
   border-top: 0;
   padding-top: 0.25rem;
 }
+.ex-head {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin-bottom: 0.8rem;
+}
 .ex-logo {
   flex: none;
-  width: 84px;
-  height: 56px;
-  object-fit: contain;
-  margin-top: 0.15rem;
-}
-.ex-body {
-  flex: 1;
-  min-width: 0;
-}
-.ex-top {
+  width: 60px;
+  height: 60px;
+  padding: 7px;
+  box-sizing: border-box;
+  background: #fff;
+  border: 1px solid #e2e5ea;
+  border-radius: 14px;
   display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  column-gap: 1rem;
-  font-size: 0.95rem;
+  align-items: center;
+  justify-content: center;
+}
+.ex-logo img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+.ex-meta {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.45;
 }
 .ex-role {
   color: var(--global-theme-color);
   font-weight: 500;
+  font-size: 1.02rem;
+}
+.ex-when {
+  font-size: 0.95rem;
 }
 .ex-when,
 .ex-org {
   color: var(--global-text-color-light);
 }
 .ex-title {
-  margin: 0.2rem 0 0.15rem;
+  margin: 0 0 0.15rem;
   font-size: 1.2rem;
   font-weight: 500;
   line-height: 1.35;
@@ -88,15 +101,6 @@ ul.ex-desc {
 }
 ul.ex-desc li + li {
   margin-top: 0.3rem;
-}
-@media (max-width: 576px) {
-  .ex-item {
-    gap: 0.85rem;
-  }
-  .ex-logo {
-    width: 54px;
-    height: 38px;
-  }
 }
 
 /* Contact: label on the left, link on the right. */
@@ -280,8 +284,14 @@ ul.ex-desc li + li {
     padding: 1.1rem 0;
   }
   .ex-logo {
-    width: 40px;
-    height: 30px;
+    width: 50px;
+    height: 50px;
+    padding: 6px;
+    border-radius: 12px;
+  }
+  .ex-head {
+    gap: 0.75rem;
+    margin-bottom: 0.65rem;
   }
   .ex-title {
     font-size: 1.08rem;

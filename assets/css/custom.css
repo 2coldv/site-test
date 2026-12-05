@@ -179,3 +179,64 @@ ul.ex-desc li + li {
     width: 100%;
   }
 }
+
+/* Academic projects: everything about each project on one page. */
+.ap-item {
+  padding: 1.6rem 0 1.8rem;
+  border-top: 1px solid var(--global-divider-color);
+}
+.ap-item:first-child {
+  border-top: 0;
+  padding-top: 0.25rem;
+}
+.ap-key {
+  margin: 0 0 0.6rem;
+  font-size: 0.95rem;
+}
+.ap-list {
+  margin: 0;
+  padding-left: 1.15rem;
+}
+.ap-list li + li {
+  margin-top: 0.3rem;
+}
+.ap-figs {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.1rem;
+}
+.ap-figs figure {
+  flex: var(--ar, 1) 1 0;
+  min-width: 0;
+  margin: 0;
+}
+.ap-figs img,
+.ap-qo .pj-scroll {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #e3e6eb;
+  border-radius: 8px;
+}
+.ap-qo {
+  margin: 1.1rem 0 0;
+}
+.ap-figs figcaption,
+.ap-qo figcaption {
+  margin-top: 0.45rem;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--global-text-color-light);
+}
+.ap-qo .key {
+  display: inline-block;
+  width: 10px;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--k);
+  vertical-align: middle;
+  margin: 0 5px 0 2px;
+}
+.ap-qo .key:not(:first-child) {
+  margin-left: 10px;
+}

@@ -208,6 +208,7 @@ ul.ex-desc li + li {
 .ap-figs figure {
   flex: var(--ar, 1) 1 0;
   min-width: 0;
+  max-width: calc(380px * var(--ar, 1));
   margin: 0;
 }
 .ap-figs img,

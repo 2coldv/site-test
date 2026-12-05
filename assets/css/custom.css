@@ -1,0 +1,34 @@
+/* Site-specific styles, loaded after the al-folio theme. */
+
+/* Accent color: the blue used on the earlier site. */
+:root {
+  --global-theme-color: #1f5fd1;
+  --global-hover-color: #1f5fd1;
+}
+
+/* Home: CV / Email / LinkedIn sit beside the name, the subtitle goes on its own line below. */
+.post-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 1.25rem;
+}
+.post-header .post-description {
+  flex-basis: 100%;
+}
+.post-header .desc {
+  display: contents;
+}
+.post-header .home-links {
+  order: 1;
+  font-size: 1rem;
+  white-space: nowrap;
+}
+.post-header .home-links .sep {
+  margin: 0 0.45em;
+  color: var(--global-text-color-light);
+}
+.post-header .home-sub {
+  order: 2;
+  flex-basis: 100%;
+}

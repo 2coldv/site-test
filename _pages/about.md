@@ -2,7 +2,9 @@
 layout: about
 title: Home
 permalink: /
-subtitle: Integrated Photonics · Quantum Computing · Nonlinear Optics
+subtitle: >
+  <span class="home-sub">Integrated Photonics · Quantum Computing · Nonlinear Optics</span>
+  <span class="home-links"><a href="https://chanseunglee.com/Chanseung%20Lee-CV.pdf">CV</a><span class="sep">/</span><a href="mailto:cslee20a@gmail.com">Email</a><span class="sep">/</span><a href="https://www.linkedin.com/in/chanseung-lee-37251732a">LinkedIn</a></span>
 
 profile:
   align: right
@@ -10,7 +12,7 @@ profile:
   image_circular: false # crops the image to make it circular
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+social: false # the CV / Email / LinkedIn links are next to the name instead
 
 announcements:
   enabled: false

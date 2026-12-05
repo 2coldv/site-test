@@ -162,3 +162,20 @@ ul.xp-desc li + li {
     width: 100%;
   }
 }
+
+.pj-imglink {
+  flex: none;
+  line-height: 0;
+}
+.pj-t a {
+  color: inherit;
+}
+.pj-t a:hover {
+  color: var(--global-theme-color);
+  text-decoration: none;
+}
+@media (max-width: 576px) {
+  .pj-imglink {
+    width: 100%;
+  }
+}

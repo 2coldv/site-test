@@ -17,9 +17,9 @@ nav: false
   </div>
 
   <div class="pj-row">
-    <img class="pj-img" src="{{ '/assets/img/meas-chip.jpg' | relative_url }}" alt="The Si₃N₄ chip on the measurement stage">
+    <a class="pj-imglink" href="{{ '/projects/microring-characterization/' | relative_url }}"><img class="pj-img" src="{{ '/assets/img/meas-chip.jpg' | relative_url }}" alt="The Si₃N₄ chip on the measurement stage"></a>
     <div>
-      <h3 class="pj-t">Characterization of SiN Microring Resonators</h3>
+      <h3 class="pj-t"><a href="{{ '/projects/microring-characterization/' | relative_url }}">Characterization of SiN Microring Resonators</a></h3>
       <p class="pj-m">SNU, Q-SPIN Lab · 2026</p>
       <p class="pj-d">Measured the transmission of a racetrack resonator and a coupled double ring on the Si₃N₄ chip in the 1550 nm band.</p>
     </div>

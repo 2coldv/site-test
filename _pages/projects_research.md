@@ -8,7 +8,7 @@ nav: false
 <div class="pj-rows">
 
   <div class="pj-row">
-    <img class="pj-img" src="{{ '/assets/img/qfc2-mode1.jpg' | relative_url }}" alt="Simulated optical mode of the TFLN-on-SiN waveguide">
+    <img class="pj-img" src="{{ '/assets/img/project-qfc-mode.png' | relative_url }}" alt="Simulated 1950 nm pump mode of the TFLN-on-SiN waveguide">
     <div>
       <h3 class="pj-t">On-Chip Quantum Frequency Conversion in TFLN-on-SiN Waveguides</h3>
       <p class="pj-m">SNU, Q-SPIN Lab · with SAIT · 2026</p>

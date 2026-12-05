@@ -14,12 +14,12 @@ The same four-wave mixing in one microring gives three different kinds of light,
 
 ## Quantum frequency conversion
 
-Most quantum memories emit photons at visible or near-infrared wavelengths, where optical fiber is lossy. Quantum frequency conversion shifts a single photon to a telecom wavelength while keeping its quantum state, so it can travel kilometers of fiber.
+Quantum frequency conversion shifts a single photon to a telecom wavelength while keeping its quantum state, so it can travel kilometers of fiber.
 
 {% include fig-qfc.html %}
 
 ## Optical interconnects & co-packaged optics
 
-One comb source supplies many evenly spaced wavelengths on a single fiber. Packaging the photonic chiplets next to the driver and receiver electronics keeps the electrical path short, which is what sets energy per bit in chip-to-chip and memory links.
+One comb source supplies many evenly spaced wavelengths, so a single fiber can carry many data channels between chips.
 
 {% include fig-link.html %}

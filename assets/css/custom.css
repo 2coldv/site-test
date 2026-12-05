@@ -350,24 +350,6 @@ ul.ex-desc li + li {
   width: 100%;
   height: auto;
 }
-.cf-right svg + svg {
-  margin-top: 1rem;
-}
-.cf-h {
-  font-size: 14.5px;
-  fill: #1b1e24;
-}
-.cf-h tspan {
-  font-weight: 700;
-}
-.cf-sub {
-  font-size: 11.5px;
-  fill: #59616d;
-}
-.cf-t {
-  font-size: 11.5px;
-  fill: #1b1e24;
-}
 .pf-cap {
   font-size: 0.9rem;
   line-height: 1.55;

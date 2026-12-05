@@ -18,7 +18,7 @@ Quantum frequency conversion shifts a single photon to a telecom wavelength whil
 
 {% include fig-qfc.html %}
 
-## Optical interconnects & co-packaged optics
+## Optical I/O for AI hardware
 
 One comb source supplies many evenly spaced wavelengths, so a single fiber can carry many data channels between chips.
 

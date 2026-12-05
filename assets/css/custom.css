@@ -366,6 +366,19 @@ ul.ex-desc li + li {
   margin: 0.9rem 0 0;
   color: #30353d;
 }
+/* Panel letters and titles: one size across panels a to e. The two drawings scale differently, so each gets its own number. */
+.cf-al {
+  font-size: 18.6px;
+}
+.cf-at {
+  font-size: 17px;
+}
+.cf-pl {
+  font-size: 11px;
+}
+.cf-pt {
+  font-size: 10px;
+}
 /* Phones: panels a and b take the full width, and the plots keep their two-row layout, lined up with them. */
 @media (max-width: 576px) {
   .cf-grid {
@@ -375,5 +388,18 @@ ul.ex-desc li + li {
   .cf-wide {
     /* puts the panel letters and the right edge of the plots on the same lines as panels a and b */
     padding: 0 6.8px 0 0.8px;
+  }
+  .cf-al {
+    font-size: 17px;
+  }
+  .cf-at {
+    font-size: 16px;
+  }
+  .cf-pl {
+    font-size: 16.5px;
+  }
+  .cf-pt {
+    font-size: 15.5px;
+    transform: translate(7.3px, 0);
   }
 }

@@ -334,3 +334,53 @@ ul.ex-desc li + li {
     gap: 0.6rem;
   }
 }
+
+/* Characterization project: chip photo and setup on the left, measured spectra on the right. */
+.cf {
+  margin: 0.5rem 0 1.6rem;
+}
+.cf-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.62fr) minmax(0, 1fr);
+  gap: 1.6rem;
+  align-items: start;
+}
+.cf-grid svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.cf-right svg + svg {
+  margin-top: 1rem;
+}
+.cf-h {
+  font-size: 14.5px;
+  fill: #1b1e24;
+}
+.cf-h tspan {
+  font-weight: 700;
+}
+.cf-sub {
+  font-size: 11.5px;
+  fill: #59616d;
+}
+.cf-t {
+  font-size: 11.5px;
+  fill: #1b1e24;
+}
+.pf-cap {
+  font-size: 0.9rem;
+  line-height: 1.55;
+  margin: 0.9rem 0 0;
+  color: #30353d;
+}
+@media (max-width: 576px) {
+  .cf-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  .cf-left {
+    max-width: 300px;
+    margin: 0 auto;
+  }
+}

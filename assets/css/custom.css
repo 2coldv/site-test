@@ -98,3 +98,23 @@ ul.xp-desc li + li {
     height: 38px;
   }
 }
+
+/* Contact: label on the left, link on the right. */
+.ct {
+  margin-top: 1.5rem;
+  border-top: 1px solid var(--global-divider-color);
+}
+.ct-row {
+  display: flex;
+  gap: 1.5rem;
+  padding: 0.85rem 0;
+  border-bottom: 1px solid var(--global-divider-color);
+}
+.ct-k {
+  flex: none;
+  width: 5.5rem;
+  color: var(--global-text-color-light);
+}
+.ct-row a {
+  overflow-wrap: anywhere;
+}

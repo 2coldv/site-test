@@ -76,6 +76,9 @@ strong {
 .post .lg .rp-ap-n {
   color: var(--global-theme-color);
 }
+.post .lg .kpi b {
+  white-space: nowrap;
+}
 /* QFC page: figures are lettered panels with a caption, as on the other project pages (no cards). */
 .post .lg .rp-figs {
   gap: 1.6rem;

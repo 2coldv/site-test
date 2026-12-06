@@ -70,6 +70,16 @@ strong {
 .post .lg .kpi {
   font-size: 1rem !important;
 }
+/* Accent color where it carries meaning: key numbers, and the section labels of the QFC page. */
+.post .lg .kpi b,
+.ap-key b,
+.post .lg .rp-ap-n {
+  color: var(--global-theme-color);
+}
+/* Project pages end with a link back to the list. */
+.pj-back {
+  margin: 2.6rem 0 0;
+}
 
 /* Wide screens: text runs in a narrower column, figures keep their width and sit centered on it. */
 @media (min-width: 992px) {

@@ -237,17 +237,41 @@ strong {
   }
 }
 
+/* Home: the introduction is set a little larger; a thin line separates the sections; the degree and the list items
+   are a tone lighter than their labels. */
+.post article p.intro {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin-bottom: 0.7rem;
+}
+.post:has(.profile) article h2 {
+  margin-top: 2.2rem;
+  padding-top: 1.6rem;
+  border-top: 1px solid var(--global-divider-color);
+}
+.post article p.deg {
+  color: var(--cap-color);
+}
+/* The first section starts below the photo, so its line does not run under it. */
+@media (min-width: 577px) {
+  .post:has(.profile) article h2#education {
+    clear: both;
+  }
+}
+
 /* Home, Education and Skills: label in a left column, items to its right; an item never breaks across two lines. */
 .kv {
   padding-left: 10.5rem;
   text-indent: -10.5rem;
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.7rem;
+  color: var(--cap-color);
 }
 .kv-k {
   display: inline-block;
   width: 10.5rem;
   text-indent: 0;
   font-weight: 500;
+  color: var(--global-text-color);
 }
 .kv-i {
   white-space: nowrap;

@@ -76,6 +76,59 @@ strong {
 .post .lg .rp-ap-n {
   color: var(--global-theme-color);
 }
+/* QFC page: figures are lettered panels with a caption, as on the other project pages (no cards). */
+.post .lg .rp-figs {
+  gap: 1.6rem;
+  align-items: start;
+  margin-top: 1.1rem;
+}
+.post .lg .rp-lite,
+.post .lg .rp-lite.rp-ab {
+  display: block;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  overflow: visible;
+}
+.post .lg .rp-lite .rp-title,
+.post .lg .rp-abh {
+  position: static;
+  margin: 0 0 0.4rem;
+  font-size: 0.95rem;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--global-text-color);
+}
+.post .lg .rp-lite .rp-title b,
+.post .lg .rp-abh b {
+  font-weight: 500;
+  margin-right: 0.45rem;
+}
+.post .lg .rp-modes + .rp-abh {
+  margin-top: 1rem;
+}
+.post .lg .mfig-cap {
+  margin: 0.9rem 0 0;
+}
+/* The two headings drawn inside the right-hand drawing of Approach 1 match the panel titles beside them. */
+.post .lg #qfcp .qh {
+  font-size: 20px;
+  font-weight: 400;
+}
+.post .lg #qfcp .qk {
+  font-weight: 500;
+}
+@media (max-width: 640px) {
+  .post .lg .rp-figs {
+    gap: 1.2rem;
+  }
+  .post .lg #qfcp .qh {
+    font-size: 19.5px;
+  }
+}
+
 /* Project pages end with a link back to the list. */
 .pj-back {
   margin: 2.6rem 0 0;

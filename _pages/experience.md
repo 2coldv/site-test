@@ -41,11 +41,11 @@ nav_order: 1
   <div class="ex-item">
     <div class="ex-head">
       <span class="ex-logo"><img src="{{ '/assets/img/logo-khu.png' | relative_url }}" alt="Kyung Hee University"></span>
-      <div class="ex-meta"><span class="ex-role">Undergraduate Graduation Research</span><span class="ex-when">Sep 2026 – Present</span></div>
+      <div class="ex-meta"><span class="ex-role">Undergraduate Graduation Research</span><span class="ex-when">Sep 2026 – Nov 2026</span></div>
     </div>
-    <h3 class="ex-title">High-k HfO₂/Al₂O₃ Gate-Stack FinFET Simulation for Space Applications</h3>
+    <h3 class="ex-title">HfO₂ and HfSiON Gate-Stack FinFET TID Simulation for Space Applications</h3>
     <p class="ex-org">Kyung Hee University (KHU)</p>
-    <p class="ex-desc">Investigating HfO₂/Al₂O₃ gate-stack FinFETs in Sentaurus TCAD, with total-ionizing-dose simulations planned to evaluate threshold-voltage shifts and leakage.</p>
+    <p class="ex-desc">Simulated six single-fin nMOS FinFETs (SiO₂, HfSiON and HfO₂ gate stacks at equal EOT, on bulk and SOI) in Sentaurus 3D TCAD, and modeled total ionizing dose (TID) up to 0.3 Mrad(SiO₂).</p>
   </div>
 
 </div>

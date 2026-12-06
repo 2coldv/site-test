@@ -148,7 +148,7 @@ nav: false
           <text x="24" y="13">Transmission through MZI 1</text>
           <text x="24" y="99">Transmission through MZI 2</text>
           <text x="18" y="27" text-anchor="end">1</text><text x="18" y="77" text-anchor="end">0</text>
-          <text x="18" y="113" text-anchor="end">1</text><text x="18" y="163" text-anchor="end">0</text>
+          <text x="18" y="113" text-anchor="end">1</text><text x="20" y="163" text-anchor="end">0.6</text>
         </g>
         <path d="M24 24H250M24 110H250" stroke="#c3c9d2" stroke-width="0.8"/>
         <path d="M24 20V74H250M24 106V160H250" fill="none" stroke="#1b1e24" stroke-width="0.9"/>
@@ -188,9 +188,9 @@ nav: false
   </div>
   <div class="sv-ctl">
     <label for="sq-range">Escape efficiency of signal and idler</label>
-    <input type="range" id="sq-range" min="0.5" max="0.975" step="0.005" value="0.5">
+    <input type="range" id="sq-range" min="0.9" max="0.975" step="0.001" value="0.9">
   </div>
-  <figcaption class="pf-cap"><b>a</b>, A principal ring between two interferometer couplers (MZI), with an auxiliary ring behind it. <b>b</b>, Transmission of each bus, drawn for equal intrinsic loss: the pump stays critically coupled, while the signal and idler dips turn broad and shallow as more light escapes. <b>c</b>, Lowest noise that loss allows: a fraction 1 − η of shot noise, where η is the escape efficiency.</figcaption>
+  <figcaption class="pf-cap"><b>a</b>, A principal ring between two interferometer couplers (MZI), with an auxiliary ring behind it. <b>b</b>, Transmission of each bus, drawn for equal intrinsic loss: the pump stays critically coupled, while the signal and idler dips turn broad and shallow as more light escapes (their axis starts at 0.6). <b>c</b>, Lowest noise that loss allows: a fraction 1 − η of shot noise, where η is the escape efficiency.</figcaption>
 </figure>
 
 <script>
@@ -198,9 +198,9 @@ nav: false
   var root = document.getElementById('sv2'); if (!root) return;
   var $ = function (id) { return document.getElementById(id); };
   // transmission past one resonance: T = 1 - 4e(1-e) / (1 + (2x/w)^2), with escape efficiency e and full linewidth w
-  function dip(id, c, w, e, xa, xb, yTop) {
+  function dip(id, c, w, e, xa, xb, yTop, tLow) {      // tLow: transmission at the bottom of the row's axis
     var d = '', y1 = yTop, y0 = yTop + 50;
-    for (var x = xa; x <= xb; x += 1) { var u = (x - c) / (w / 2), T = 1 - 4 * e * (1 - e) / (1 + u * u); d += (d ? 'L' : 'M') + x + ' ' + (y0 - T * (y0 - y1)).toFixed(1); }
+    for (var x = xa; x <= xb; x += 1) { var u = (x - c) / (w / 2), T = 1 - 4 * e * (1 - e) / (1 + u * u); d += (d ? 'L' : 'M') + x + ' ' + (y0 - (T - tLow) / (1 - tLow) * (y0 - y1)).toFixed(1); }
     $(id).setAttribute('d', d); $(id + 'f').setAttribute('d', d + 'L' + xb + ' ' + y1 + 'L' + xa + ' ' + y1 + 'Z');
   }
   var X = function (e) { return 40 + (e - 0.5) / 0.5 * 132; }, Y = function (db) { return 14 - db / 20 * 132; };
@@ -208,18 +208,18 @@ nav: false
   var d = '';
   for (var e = 0.5; e <= 0.9901; e += 0.005) d += (d ? 'L' : 'M') + X(e).toFixed(1) + ' ' + Y(floor(e)).toFixed(1);
   $('sq-cv').setAttribute('d', d);
-  var WP = 4;                     // pump linewidth on the drawing; critically coupled (e = 1/2), so twice the intrinsic linewidth
-  dip('sq-lp', 137, WP, 0.5, 24, 250, 24);
+  var WP = 3;                     // pump linewidth on the drawing; critically coupled (e = 1/2), so twice the intrinsic linewidth
+  dip('sq-lp', 137, WP, 0.5, 24, 250, 24, 0);
   function draw(e) {
     var ratio = 1 / (2 * (1 - e));               // (intrinsic / (1 - e)) / (2 x intrinsic)
-    dip('sq-li', 62, WP * ratio, e, 24, 137, 110); dip('sq-ls', 212, WP * ratio, e, 137, 250, 110);
+    dip('sq-li', 62, WP * ratio, e, 24, 137, 110, 0.6); dip('sq-ls', 212, WP * ratio, e, 137, 250, 110, 0.6);
     $('sq-lw').textContent = 'signal, idler linewidth = ' + ratio.toFixed(ratio < 10 ? 1 : 0) + ' × pump';
     $('sq-e').textContent = e.toFixed(3).replace(/0$/, '');
     $('sq-n').textContent = floor(e).toFixed(1).replace('-', '−');
     $('sq-pt').setAttribute('cx', X(e)); $('sq-pt').setAttribute('cy', Y(floor(e)));
     $('sq-vl').setAttribute('x1', X(e)); $('sq-vl').setAttribute('x2', X(e));
   }
-  var range = $('sq-range'), LO = 0.5, HI = 0.975;
+  var range = $('sq-range'), LO = 0.9, HI = 0.975;
   var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var visible = true, t0 = null, last = 0, hold = 0, PERIOD = 16000;
   function tick(t) {

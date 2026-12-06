@@ -6,8 +6,7 @@ permalink: /projects/microring-survey/
 nav: false
 ---
 <h2 class="ds-h sv-first">High-purity photon pairs</h2>
-<p>A microring makes photon pairs by spontaneous four-wave mixing: two pump photons become a signal and an idler photon in two other resonances of the ring. For a heralded single-photon source the pair should carry no spectral correlation. In an ordinary ring the pump, signal and idler resonances have the same linewidth, and that alone leaves a correlation: the purity of the heralded photon is limited to about 93% however broad the pump pulse is (<a href="https://doi.org/10.1364/OL.42.003638">Vernon et al. 2017</a>).</p>
-<p>The dual-interferometer-coupled ring removes this limit by giving the pump its own coupler. One bus couples only to the pump resonance and a second bus only to the signal and idler resonances, so the pump linewidth can be made broader than the other two.</p>
+<p>In an ordinary ring the pump, signal and idler resonances share one linewidth, which limits the purity of the heralded photon to about 92–93% (<a href="https://doi.org/10.1364/OL.42.003638">Vernon et al. 2017</a>). Coupling the pump through one interferometer and the signal and idler through another sets the pump linewidth separately, and a broader pump resonance makes the pair separable.</p>
 
 {% raw %}
 <figure class="sv-fig" id="sv1">
@@ -57,7 +56,7 @@ nav: false
     <label for="sv-range">Q of signal and idler ÷ Q of pump</label>
     <input type="range" id="sv-range" min="1" max="8" step="0.05" value="1">
   </div>
-  <figcaption class="pf-cap"><b>Giving the pump a broader resonance makes the photon pair separable.</b> <b>a</b>, Each bus touches the ring at two points and runs a hairpin with a phase shifter in between, which makes it an asymmetric Mach–Zehnder interferometer (AMZI). The pump enters through one bus; signal and idler photons leave together through the other. Moving dots show the direction of travel. <b>b</b>, The pump linewidth grows with the Q ratio while the signal and idler linewidths stay fixed (line spacing not to scale). <b>c</b>, Joint spectral intensity, with detunings in units of the signal and idler linewidth, and heralded-photon purity. Both are computed from the biphoton wavefunction of Vernon et al. (their Eq. 3) for equal signal and idler Q and a pump pulse much broader than the pump resonance. The purity is 92% at a ratio of 1 (the paper quotes a bound of 93%), 98.6% at 3 and 99.7% at 6.6.</figcaption>
+  <figcaption class="pf-cap"><b>a</b>, Each bus touches the ring twice, with a hairpin and a phase shifter in between (AMZI). <b>b</b>, Pump linewidth relative to the signal and idler linewidths. <b>c</b>, Joint spectral intensity and heralded-photon purity, computed from Eq. 3 of Vernon et al. for equal signal and idler Q and a broad pump pulse.</figcaption>
 </figure>
 
 <script>
@@ -120,7 +119,10 @@ nav: false
 </script>
 {% endraw %}
 
-<p>With equal linewidths the joint spectrum is stretched along the line where the signal and idler detunings cancel, which is the trace of energy conservation with a narrow pump resonance. A broader pump resonance relaxes that constraint, and the spectrum turns into the product of the signal line and the idler line. Vernon et al. calculate a purity of 0.999 for a device whose pump Q is 6.6 times lower than the signal and idler Q. <a href="https://doi.org/10.1364/OL.45.000073">Liu et al. 2020</a> built the scheme in a silicon ring with two interferometer couplers and measured a purity of 95 ± 1.5% from a time-integrated g<sup>(2)</sup> measurement, above the 93% bound of an ordinary ring.</p>
+<ul class="ap-list">
+  <li>Vernon et al. calculate a purity of 0.999 when the pump Q is 6.6 times lower than the signal and idler Q.</li>
+  <li><a href="https://doi.org/10.1364/OL.45.000073">Liu et al. 2020</a> built the scheme in a silicon ring and measured a purity of 95 ± 1.5%.</li>
+</ul>
 
 <h2 class="ds-h">References</h2>
 <ol class="ds-steps sv-refs">

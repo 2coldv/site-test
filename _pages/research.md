@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Research Interests
-permalink: /research/
+permalink: /research-interests/
 nav: true
 nav_order: 2
 ---

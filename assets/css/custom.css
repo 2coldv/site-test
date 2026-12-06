@@ -777,6 +777,311 @@ ul.ex-desc li + li {
   }
 }
 
+/* Notes: list pages. */
+.nl-row {
+  padding: 1.2rem 0;
+  border-top: 1px solid var(--global-divider-color);
+}
+.nl-row:first-child {
+  border-top: 0;
+  padding-top: 0.25rem;
+}
+.nl-row .pj-t {
+  margin-bottom: 0.3rem;
+}
+.nl-row p {
+  margin: 0;
+}
+.nl-soon,
+.nl-soon .pj-t {
+  color: var(--global-text-color-light);
+}
+
+/* Notes: tutorial pages moved over from the earlier site. Same type as the rest of the site; figures sit on the page without boxes. */
+.nt > .nt-sec:first-child > h2 {
+  margin-top: 0.4rem;
+}
+.nt p {
+  margin: 0.9rem 0 0;
+}
+.nt p.nt-lead {
+  margin-top: 1.6rem;
+  color: var(--global-theme-color);
+  font-weight: 500;
+}
+.nt .nt-sec > h2 + p.nt-lead {
+  margin-top: 0.9rem;
+}
+.nt p.nt-key {
+  margin-top: 1rem;
+  padding-left: 1rem;
+  border-left: 3px solid var(--global-theme-color);
+}
+.nt-list {
+  margin: 0.6rem 0 0;
+  padding-left: 1.15rem;
+}
+.nt-list li + li {
+  margin-top: 0.3rem;
+}
+.nt .mi {
+  display: inline-block;
+  overflow: visible;
+  color: var(--global-text-color);
+}
+.nm {
+  margin: 1rem 0 0;
+  text-align: center;
+  font-size: 1.1rem;
+  color: var(--global-text-color);
+}
+.nm svg {
+  display: inline-block;
+  max-width: 100%;
+  height: auto;
+  overflow: visible;
+}
+.nm-note::after {
+  content: "(power conservation)";
+  display: inline-block;
+  margin-left: 12px;
+  font-size: var(--fs-small);
+  color: var(--global-text-color-light);
+  vertical-align: 0.35em;
+}
+.nm-ph {
+  display: none;
+}
+.nt-box {
+  margin-top: 1.2rem;
+  padding: 0.2rem 1.2rem 1.1rem;
+  background: #f4f6f9;
+  border-radius: 8px;
+}
+.nf {
+  margin: 1.4rem 0 0;
+}
+.nf figure {
+  margin: 0;
+}
+.nf figure > svg,
+.rn-four > svg,
+.rn-try-fig > svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  font-family: inherit;
+  fill: #22262d;
+}
+.nf figcaption {
+  margin-top: 0.7rem;
+  font-size: var(--fs-small);
+  line-height: 1.55;
+  color: var(--cap-color);
+}
+.nf figcaption.rn-leg {
+  display: grid;
+  gap: 4px;
+}
+.rn-leg i {
+  display: inline-block;
+  width: 22px;
+  height: 3px;
+  margin-right: 9px;
+  border-radius: 2px;
+  vertical-align: middle;
+}
+.nf-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.6rem;
+}
+#rn-mean {
+  max-width: 640px;
+  margin-inline: auto;
+}
+.rn-paths-m {
+  display: none !important;
+}
+.rn-four {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+.rn-try {
+  display: grid;
+  grid-template-columns: minmax(0, 300px) minmax(0, 1fr);
+  gap: 2.4rem;
+  align-items: center;
+}
+.rn-try-h {
+  font-size: var(--fs-small);
+  font-weight: 500;
+  color: var(--global-text-color-light);
+}
+.rn-try-ctl label {
+  display: block;
+  margin: 0.4rem 0 0;
+  font-weight: 500;
+}
+.rn-range {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 0.7rem;
+  font-size: var(--fs-small);
+  color: var(--global-text-color-light);
+}
+.rn-range span {
+  color: inherit;
+}
+.rn-range input {
+  flex: 1;
+  min-width: 0;
+  accent-color: var(--global-theme-color);
+}
+.rn-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 1rem;
+}
+.rn-btns button {
+  padding: 0.35rem 0.8rem;
+  border: 1px solid #d9dde4;
+  border-radius: 999px;
+  background: #fff;
+  font: inherit;
+  font-size: var(--fs-small);
+  color: var(--cap-color);
+  cursor: pointer;
+}
+.rn-btns button:hover {
+  border-color: #b9bfc9;
+}
+.rn-btns button[aria-pressed="true"] {
+  color: #fff;
+  background: var(--global-text-color);
+  border-color: var(--global-text-color);
+}
+.nt p.rn-state {
+  margin-top: 1rem;
+  font-size: var(--fs-small);
+  color: var(--cap-color);
+}
+.rn-split {
+  display: grid;
+  grid-template-columns: minmax(0, 320px) minmax(0, 1fr);
+  gap: 2.4rem;
+  align-items: center;
+}
+.rn-split > div > p.nt-lead:first-child {
+  margin-top: 0.9rem;
+}
+.rn-split .nm {
+  text-align: left;
+  padding-left: 1.2rem;
+}
+.rn-split-plot {
+  grid-template-columns: minmax(0, 1.85fr) minmax(0, 1fr);
+  margin-top: 0.4rem;
+}
+.rn-cond {
+  text-align: center;
+}
+.rn-cond .nm {
+  margin-top: 0.5rem;
+  text-align: center;
+  padding-left: 0;
+}
+.rn-cond-h {
+  font-weight: 500;
+}
+.rn-cond-n {
+  font-size: var(--fs-small);
+  color: var(--global-text-color-light);
+}
+.rn-down {
+  margin-top: 0.4rem;
+  font-size: 1.2rem;
+  line-height: 1;
+  color: var(--global-text-color-light);
+}
+.nt p.rn-cond-key {
+  margin-top: 1rem;
+  font-weight: 500;
+  color: #e03131;
+  text-align: center;
+}
+/* Wide screens: the four-panel figure and the path figure use the full figure width. */
+@media (min-width: 992px) {
+  .post .nt .nf:has(.rn-four),
+  .post .nt .nf:has(.rn-paths) {
+    width: var(--fig-w);
+  }
+}
+@media (max-width: 820px) {
+  .rn-four {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px 8px;
+  }
+  .rn-split,
+  .rn-split-plot {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+  .rn-split > .nf {
+    max-width: 340px;
+    margin-inline: auto;
+    width: 100%;
+  }
+  .rn-split-plot > .nf {
+    max-width: none;
+  }
+  .rn-cond {
+    margin-top: 1.5rem;
+  }
+}
+@media (max-width: 640px) {
+  .nm {
+    font-size: 1rem;
+  }
+  .nm-pc {
+    display: none;
+  }
+  .nm-ph {
+    display: block;
+  }
+  .nf-2 {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+  }
+  .rn-paths {
+    display: none !important;
+  }
+  .rn-paths-m {
+    display: block !important;
+    max-width: 290px;
+    margin-inline: auto;
+  }
+  .rn-try {
+    grid-template-columns: 1fr;
+    gap: 0.9rem;
+  }
+  .rn-try-fig {
+    max-width: 250px;
+    margin-inline: auto;
+    width: 100%;
+  }
+  .nt-box {
+    padding: 0.1rem 0.9rem 1rem;
+  }
+  .rn-split .nm {
+    padding-left: 0;
+    text-align: center;
+  }
+}
+
 /* Enlarged figures on phones (assets/js/figzoom.js). A small button sits above each figure, at the right. */
 .fz-btn {
   display: none;

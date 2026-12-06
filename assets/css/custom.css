@@ -512,18 +512,6 @@ ul.ex-desc li + li {
     animation: none;
   }
 }
-.sv-ctl {
-  display: flex;
-  align-items: center;
-  gap: 0.8rem;
-  margin: 0.9rem 0 0.2rem;
-  font-size: 0.9rem;
-}
-.sv-ctl input {
-  flex: 1;
-  min-width: 0;
-  accent-color: var(--global-theme-color);
-}
 .sv-refs {
   font-size: 0.92rem;
 }
@@ -534,13 +522,5 @@ ul.ex-desc li + li {
   }
   .sv-a {
     grid-column: 1 / -1;
-  }
-  .sv-ctl {
-    flex-wrap: wrap;
-    gap: 0.4rem 0.7rem;
-    font-size: 0.8rem;
-  }
-  .sv-ctl input {
-    flex-basis: 100%;
   }
 }

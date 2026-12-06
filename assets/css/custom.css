@@ -37,6 +37,7 @@ strong {
 .post .post-title {
   font-size: var(--fs-title);
   line-height: 1.2;
+  text-wrap: balance;
 }
 .post .post-description {
   font-size: var(--fs-small);

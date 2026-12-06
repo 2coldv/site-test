@@ -1,9 +1,98 @@
 /* Site-specific styles, loaded after the al-folio theme. */
 
-/* Accent color: the blue used on the earlier site. */
+/* Accent color: the blue used on the earlier site. Text is a soft black, grey text is dark enough to read. */
 :root {
   --global-theme-color: #1f5fd1;
   --global-hover-color: #1f5fd1;
+  --global-text-color: #1b1e24;
+  --global-text-color-light: #646b76;
+  --cap-color: #3a4049;
+  /* One type scale for every page. */
+  --fs-title: 2.25rem; /* page title */
+  --fs-h2: 1.5rem; /* section heading */
+  --fs-h3: 1.15rem; /* item title */
+  --fs-small: 0.9rem; /* captions and meta lines */
+  /* Text column and the width figures may take on wide screens. */
+  --text-w: 780px;
+  --fig-w: 900px;
+}
+
+/* Type: regular weight for body text, the theme's light weight only for the page title. */
+body {
+  font-weight: 400;
+  line-height: 1.6;
+}
+h2,
+h3,
+h4 {
+  font-weight: 400;
+}
+b,
+strong {
+  font-weight: 500;
+}
+.navbar.navbar-light .navbar-nav .nav-item.active > .nav-link {
+  font-weight: 500;
+}
+.post .post-title {
+  font-size: var(--fs-title);
+  line-height: 1.2;
+}
+.post .post-description {
+  font-size: var(--fs-small);
+  color: var(--global-text-color-light);
+}
+/* Section headings: the same on every page (the QFC page marks them up as h4). */
+.post h2,
+.post .lg .rp-ap {
+  font-size: var(--fs-h2) !important;
+  line-height: 1.3;
+}
+.post h2 {
+  margin: 2.4rem 0 0.7rem;
+}
+.post article > h2:first-child {
+  margin-top: 0.4rem;
+}
+/* Captions: one size and one color. */
+.pf-cap,
+.ap-figs figcaption,
+.ap-qo figcaption,
+.post .lg .mfig-cap {
+  font-size: var(--fs-small) !important;
+  line-height: 1.55;
+  color: var(--cap-color) !important;
+}
+.post .lg {
+  color: inherit;
+  line-height: inherit;
+}
+.post .lg .kpi {
+  font-size: 1rem !important;
+}
+
+/* Wide screens: text runs in a narrower column, figures keep their width and sit centered on it. */
+@media (min-width: 992px) {
+  .container[role="main"] {
+    max-width: calc(var(--text-w) + 30px);
+  }
+  .post .pf,
+  .post .cf,
+  .post .ds-fig,
+  .post .sv-fig,
+  .post .lg .rp-figs {
+    width: var(--fig-w);
+    max-width: none;
+    margin-left: calc(50% - var(--fig-w) / 2);
+  }
+  .post .pf > figcaption,
+  .post .cf > figcaption,
+  .post .ds-fig > figcaption,
+  .post .sv-fig > figcaption {
+    max-width: var(--text-w);
+    margin-left: auto;
+    margin-right: auto;
+  }
 }
 
 /* Home: CV / Email / LinkedIn sit beside the name, the subtitle goes on its own line below. */
@@ -31,6 +120,10 @@
 .post-header .home-sub {
   order: 2;
   flex-basis: 100%;
+  color: var(--global-text-color-light);
+}
+.post-header:has(.desc) {
+  margin-bottom: 0.9rem;
 }
 
 /* Experience: logo tile with role and dates beside it; title and summary run the full width below. */
@@ -74,10 +167,10 @@
 .ex-role {
   color: var(--global-theme-color);
   font-weight: 500;
-  font-size: 1.02rem;
+  font-size: 1rem;
 }
 .ex-when {
-  font-size: 0.95rem;
+  font-size: var(--fs-small);
 }
 .ex-when,
 .ex-org {
@@ -85,13 +178,13 @@
 }
 .ex-title {
   margin: 0 0 0.15rem;
-  font-size: 1.2rem;
+  font-size: var(--fs-h3);
   font-weight: 500;
   line-height: 1.35;
 }
 .ex-org {
   margin: 0;
-  font-size: 0.95rem;
+  font-size: var(--fs-small);
 }
 .ex-desc {
   margin: 0.55rem 0 0;
@@ -144,13 +237,13 @@ ul.ex-desc li + li {
   border-radius: 8px;
 }
 .pj-t {
-  font-size: 1.15rem;
+  font-size: var(--fs-h3);
   font-weight: 500;
   line-height: 1.35;
   margin: 0 0 0.25rem;
 }
 .pj-m {
-  font-size: 0.9rem;
+  font-size: var(--fs-small);
   color: var(--global-text-color-light);
   margin: 0 0 0.5rem;
 }
@@ -195,7 +288,6 @@ ul.ex-desc li + li {
 }
 .ap-key {
   margin: 0 0 0.6rem;
-  font-size: 0.95rem;
 }
 .ap-list {
   margin: 0;
@@ -229,9 +321,6 @@ ul.ex-desc li + li {
 .ap-figs figcaption,
 .ap-qo figcaption {
   margin-top: 0.45rem;
-  font-size: 0.85rem;
-  line-height: 1.5;
-  color: var(--global-text-color-light);
 }
 .ap-qo .key {
   display: inline-block;
@@ -251,15 +340,13 @@ ul.ex-desc li + li {
   html {
     font-size: 14px;
   }
-  h1.post-title,
-  .post-header .post-title {
-    font-size: 1.9rem;
-    line-height: 1.2;
+  :root {
+    --fs-title: 1.9rem;
+    --fs-h2: 1.3rem;
+    --fs-h3: 1.08rem;
   }
-  .post h2,
-  article h2 {
-    font-size: 1.4rem;
-    line-height: 1.3;
+  .post h2 {
+    margin-top: 1.9rem;
   }
   .post-header {
     margin-bottom: 1.2rem;
@@ -292,9 +379,6 @@ ul.ex-desc li + li {
   .ex-head {
     gap: 0.75rem;
     margin-bottom: 0.65rem;
-  }
-  .ex-title {
-    font-size: 1.08rem;
   }
 
   /* Projects list: small picture beside the title, summary underneath. */
@@ -337,9 +421,6 @@ ul.ex-desc li + li {
   .ap-item {
     padding: 1.2rem 0 1.4rem;
   }
-  .ap-item .pj-t {
-    font-size: 1.08rem;
-  }
   .ap-figs {
     gap: 0.6rem;
   }
@@ -361,10 +442,7 @@ ul.ex-desc li + li {
   height: auto;
 }
 .pf-cap {
-  font-size: 0.9rem;
-  line-height: 1.55;
   margin: 0.9rem 0 0;
-  color: #30353d;
 }
 /* Panel letters and titles: one size across panels a to e. The two drawings scale differently, so each gets its own number. */
 .cf-al {
@@ -405,10 +483,6 @@ ul.ex-desc li + li {
 }
 
 /* Design and simulation project: headings, method steps, and rows of simulated spectra taken from the slides. */
-.ds-h {
-  font-size: 1.35rem;
-  margin: 2.2rem 0 0.8rem;
-}
 .ds-steps {
   padding-left: 1.3rem;
   margin: 0;
@@ -443,10 +517,6 @@ ul.ex-desc li + li {
   margin-right: 0.45rem;
 }
 @media (max-width: 576px) {
-  .ds-h {
-    font-size: 1.15rem;
-    margin-top: 1.7rem;
-  }
   .ds-row {
     gap: 0.5rem;
   }
@@ -459,9 +529,6 @@ ul.ex-desc li + li {
 }
 
 /* Survey project: animated figure of the dual-AMZI-coupled ring. */
-.sv-first {
-  margin-top: 0.4rem;
-}
 .sv-fig {
   margin: 1.6rem 0 1.4rem;
 }
@@ -513,7 +580,7 @@ ul.ex-desc li + li {
   }
 }
 .sv-refs {
-  font-size: 0.92rem;
+  font-size: var(--fs-small);
 }
 @media (max-width: 576px) {
   .sv-grid {

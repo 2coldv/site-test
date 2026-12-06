@@ -127,6 +127,11 @@ strong {
   .post .lg .rp-figs {
     gap: 1.2rem;
   }
+  /* One key number per line. */
+  .post .lg .kpi {
+    display: block;
+    margin-right: 0;
+  }
   .post .lg #qfcp .qh {
     font-size: 19.5px;
   }

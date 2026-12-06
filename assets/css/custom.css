@@ -511,6 +511,11 @@ ul.ex-desc li + li {
   .post h2 {
     margin-top: 1.9rem;
   }
+  /* Project pages have long titles: a smaller size keeps them to two or three lines. */
+  .post-header:has(.post-description:not(:empty)) .post-title {
+    font-size: 1.6rem;
+    line-height: 1.25;
+  }
   .post-header {
     margin-bottom: 1.2rem;
   }

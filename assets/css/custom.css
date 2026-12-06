@@ -142,10 +142,11 @@ strong {
   margin: 2.6rem 0 0;
 }
 
-/* Wide screens: text runs in a narrower column, figures keep their width and sit centered on it. */
+/* Wide screens: everything starts at the same left edge as the nav. Text runs 780px wide, figures use the full 900px. */
 @media (min-width: 992px) {
-  .container[role="main"] {
-    max-width: calc(var(--text-w) + 30px);
+  .post .post-header,
+  .post article {
+    max-width: var(--text-w);
   }
   .post .pf,
   .post .cf,
@@ -154,15 +155,20 @@ strong {
   .post .lg .rp-figs {
     width: var(--fig-w);
     max-width: none;
-    margin-left: calc(50% - var(--fig-w) / 2);
   }
   .post .pf > figcaption,
   .post .cf > figcaption,
   .post .ds-fig > figcaption,
   .post .sv-fig > figcaption {
     max-width: var(--text-w);
-    margin-left: auto;
-    margin-right: auto;
+  }
+  /* The QFC page lays its sections out in a grid: keep its column at the text width so only the figures run wide. */
+  .post .lg .rp-item {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  /* Contact stays centered on the page. */
+  .post article:has(.c-center) {
+    max-width: none;
   }
 }
 

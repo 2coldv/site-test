@@ -41,7 +41,7 @@ nav_order: 1
   <div class="ex-item">
     <div class="ex-head">
       <span class="ex-logo"><img src="{{ '/assets/img/logo-khu.png' | relative_url }}" alt="Kyung Hee University"></span>
-      <div class="ex-meta"><span class="ex-role">Undergraduate Graduation Research</span><span class="ex-when">Sep 2026 – Nov 2026</span></div>
+      <div class="ex-meta"><span class="ex-role">Undergraduate Graduation Research</span><span class="ex-when">Sep 2026 – Dec 2026</span></div>
     </div>
     <h3 class="ex-title">HfO₂ and HfSiON Gate-Stack FinFET TID Simulation for Space Applications</h3>
     <p class="ex-org">Kyung Hee University (KHU)</p>

@@ -15,7 +15,7 @@ nav_order: 1
     </div>
     <h3 class="ex-title">On-Chip Quantum Frequency Conversion in TFLN-on-SiN Waveguides</h3>
     <p class="ex-org">Seoul National University (SNU), Q-SPIN Lab · Project with Samsung Advanced Institute of Technology (SAIT)</p>
-    <p class="ex-desc">Designed two TFLN-on-SiN waveguide platforms for quantum frequency conversion: a modal phase-matched design with laterally split-poled domains (simulated 350 %/W/cm²) and a quasi-phase-matched design (simulated ~10,400 %/W/cm²). <a href="{{ '/projects/qfc/' | relative_url }}">Project details →</a></p>
+    <p class="ex-desc">Designed two TFLN-on-SiN waveguide platforms for quantum frequency conversion: a modal phase-matched design with laterally split-poled domains and a quasi-phase-matched design. <a href="{{ '/projects/qfc/' | relative_url }}">Project details →</a></p>
   </div>
 
   <div class="ex-item">
@@ -25,7 +25,7 @@ nav_order: 1
     </div>
     <h3 class="ex-title">Microring Resonator Photon-Pair Sources Based on SFWM</h3>
     <p class="ex-org">KAIST, Q-SPIN Lab</p>
-    <p class="ex-desc">Studied silicon nitride microring resonators for high-purity photon-pair generation via spontaneous four-wave mixing, including ring–bus coupling regimes and MZI-based structures.</p>
+    <p class="ex-desc">Studied silicon nitride microrings for high-purity photon-pair generation by spontaneous four-wave mixing, including ring–bus coupling regimes and MZI-based structures. <a href="{{ '/projects/microring-survey/' | relative_url }}">Project details →</a></p>
   </div>
 
   <div class="ex-item">
@@ -35,10 +35,7 @@ nav_order: 1
     </div>
     <h3 class="ex-title">Photonic Integrated Circuit Design and Tape-Out</h3>
     <p class="ex-org">KAIST, Q-SPIN Lab</p>
-    <ul class="ex-desc">
-      <li>Designed single, racetrack, and coupled double-ring SiN microresonators for SFWM photon-pair sources in a LIGENTEC MPW tape-out, and simulated their resonance characteristics such as the Q factor.</li>
-      <li>Determined the critical-coupling condition for the squeezed-light ring through coupling-gap sweeps.</li>
-    </ul>
+    <p class="ex-desc">Designed single, racetrack and coupled double-ring SiN microrings for photon-pair sources in a LIGENTEC MPW tape-out, and determined the critical-coupling condition of the squeezed-light ring by gap sweeps. <a href="{{ '/projects/microring-design/' | relative_url }}">Project details →</a></p>
   </div>
 
   <div class="ex-item">

@@ -762,6 +762,10 @@ ul.ex-desc li + li {
     gap: 1.2rem;
   }
 }
+/* In the enlarged view on phones the plot takes the whole frame. */
+.fz-frame .ds-cc {
+  display: block;
+}
 .ds-t b {
   margin-right: 0.45rem;
 }

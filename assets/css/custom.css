@@ -403,3 +403,57 @@ ul.ex-desc li + li {
     transform: translate(7.3px, 0);
   }
 }
+
+/* Design and simulation project: headings, method steps, and rows of simulated spectra taken from the slides. */
+.ds-h {
+  font-size: 1.35rem;
+  margin: 2.2rem 0 0.8rem;
+}
+.ds-steps {
+  padding-left: 1.3rem;
+  margin: 0;
+}
+.ds-steps li + li {
+  margin-top: 0.4rem;
+}
+.ds-fig {
+  margin: 0 0 1rem;
+}
+.ds-row {
+  display: grid;
+  gap: 1.2rem;
+  align-items: end;
+}
+.ds-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.ds-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.ds-row img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.ds-t {
+  margin: 0 0 0.4rem;
+  font-size: 0.95rem;
+}
+.ds-t b {
+  margin-right: 0.45rem;
+}
+@media (max-width: 576px) {
+  .ds-h {
+    font-size: 1.15rem;
+    margin-top: 1.7rem;
+  }
+  .ds-row {
+    gap: 0.5rem;
+  }
+  .ds-t {
+    font-size: 0.72rem;
+  }
+  .ds-t b {
+    margin-right: 0.25rem;
+  }
+}

@@ -23,13 +23,18 @@ latest_posts:
   enabled: false
 ---
 
-I'm a senior at Kyung Hee University, South Korea, interested in integrated photonics, photonic quantum computing, and optical I/O. I started my research at KAIST in Prof. Donguk Nam's [Q-SPIN Lab](https://donguknam.com/). I aim to build scalable, manufacturable photonic chips for quantum computing and optical I/O in AI hardware.
+I'm a senior at Kyung Hee University, South Korea, interested in integrated photonics, photonic quantum computing, and optical I/O. I started my research at KAIST in Prof. Donguk Nam's [Q-SPIN Lab](https://donguknam.com/).
+{: .intro}
+
+I aim to build scalable, manufacturable photonic chips for quantum computing and optical I/O in AI hardware.
+{: .intro}
 
 ## Education
 
 **Kyung Hee University** · Mar 2023 – Feb 2027 (expected)
 
 B.S. in Applied Physics and B.Eng. in Electronic Engineering (double major)
+{: .deg}
 
 <p class="kv"><span class="kv-k">Relevant coursework</span><span class="kv-i">Semiconductor Engineering</span> · <span class="kv-i">Semiconductor Fabrication</span> · <span class="kv-i">Physical Electronics</span> · <span class="kv-i">Fourier Optics</span> · <span class="kv-i">Electromagnetism</span> · <span class="kv-i">Quantum Mechanics</span> · <span class="kv-i">Experiments for Quantum Information</span></p>
 

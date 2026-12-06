@@ -177,7 +177,7 @@ strong {
   }
 }
 
-/* Page header: the title, then the subtitle or description on its own line below. */
+/* Page header: the title, then the subtitle or description on its own line below. On Home the CV / Email / LinkedIn icons sit beside the name. */
 .post-header {
   display: flex;
   flex-wrap: wrap;
@@ -190,19 +190,20 @@ strong {
 .post-header .desc {
   display: contents;
 }
-/* Home: CV, Email and LinkedIn icons, centered under the photo. */
+/* Home: CV, Email and LinkedIn icons. The page holds them twice: beside the name on wide screens, under the photo on phones. */
 .post .profile .more-info {
-  margin: 0.9rem 0 0;
-  font-family: inherit;
-  text-align: center;
+  display: none;
 }
 .home-links {
   display: inline-flex;
   align-items: center;
-  gap: 1.1rem;
-  font-size: 1.4rem;
+  gap: 0.9rem;
+  font-size: 1.35rem;
   line-height: 1;
   white-space: nowrap;
+}
+.post-header .home-links {
+  order: 1;
 }
 .home-links a:hover {
   text-decoration: none;
@@ -216,6 +217,7 @@ strong {
   font-size: 1.22em;
 }
 .post-header .home-sub {
+  order: 2;
   flex-basis: 100%;
   color: var(--global-text-color-light);
 }
@@ -528,6 +530,15 @@ ul.ex-desc li + li {
   /* Home: name, links and a smaller photo, centered. */
   .post-header:has(.desc) {
     justify-content: center;
+    text-align: center;
+  }
+  .post-header .home-links {
+    display: none;
+  }
+  .post .profile .more-info {
+    display: block;
+    margin: 0.9rem 0 0;
+    font-family: inherit;
     text-align: center;
   }
   .home-links {

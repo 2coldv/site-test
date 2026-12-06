@@ -422,7 +422,7 @@ ul.ex-desc li + li {
 .ds-row {
   display: grid;
   gap: 1.2rem;
-  align-items: end;
+  align-items: start;
 }
 .ds-3 {
   grid-template-columns: repeat(3, minmax(0, 1fr));

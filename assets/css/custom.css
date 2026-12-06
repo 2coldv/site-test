@@ -136,6 +136,19 @@ strong {
 .post-header:has(.desc) {
   margin-bottom: 0.9rem;
 }
+/* Home: round profile photo. */
+.post .profile img {
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 50%;
+}
+@media (min-width: 577px) {
+  .post .profile.float-right {
+    width: 27%;
+    margin-left: 1.6rem;
+  }
+}
+
 /* Home, Education and Skills: label in a left column, items to its right; an item never breaks across two lines. */
 .kv {
   padding-left: 10.5rem;

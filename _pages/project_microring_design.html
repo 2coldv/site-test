@@ -1,0 +1,39 @@
+---
+layout: page
+title: Design and Simulation of SiN Microring Photon-Pair Sources
+description: KAIST, Q-SPIN Lab · LIGENTEC SiN MPW tape-out · 2026
+permalink: /projects/microring-design/
+nav: false
+---
+<ul class="ap-list">
+  <li>Studied spontaneous four-wave mixing (SFWM) in Si₃N₄ microrings and how ring–bus coupling sets the resonance Q and the photon-pair generation rate.</li>
+  <li>Studied single- and double-ring structures for photon-pair generation, and MZI, AMZI, and RMZI interferometers for on-chip tuning and filtering.</li>
+  <li>Designed the photon-source section of a LIGENTEC SiN MPW tape-out with the team, covering single- and double-ring and racetrack devices.</li>
+  <li>Simulated the designs with 3D FDTD (coupling), MODE (loss and dispersion), and INTERCONNECT (resonance spectra and Q factors).</li>
+</ul>
+
+<h2 class="ds-h">Simulation method</h2>
+<ol class="ds-steps">
+  <li><b>Coupling.</b> A 3D FDTD simulation of the bus–ring coupler gives the power coupling coefficient as a function of frequency.</li>
+  <li><b>Waveguide.</b> The FDE solver in MODE gives the effective index, group index and dispersion of the straight and the bent waveguide (1 µm wide, 350 nm thick).</li>
+  <li><b>Ring.</b> The resonator is assembled from these elements in INTERCONNECT, an optical network analyzer computes its transmission, and the Q factor is read from each resonance.</li>
+</ol>
+
+<h2 class="ds-h">Coupling gap of a single racetrack</h2>
+<figure class="ds-fig">
+  <div class="ds-row ds-3">
+    <div><p class="ds-t"><b>a</b> Gap 500 nm</p><img src="{{ '/assets/img/sim-d01.png' | relative_url }}" alt="Simulated transmission of the racetrack with a 500 nm gap: three broad resonances between 1550 and 1560 nm"></div>
+    <div><p class="ds-t"><b>b</b> Gap 650 nm</p><img src="{{ '/assets/img/sim-d03.png' | relative_url }}" alt="Simulated transmission of the racetrack with a 650 nm gap: the three resonances are narrower"></div>
+    <div><p class="ds-t"><b>c</b> Gap 800 nm</p><img src="{{ '/assets/img/sim-d04.png' | relative_url }}" alt="Simulated transmission of the racetrack with an 800 nm gap: the three resonances are narrowest"></div>
+  </div>
+  <figcaption class="pf-cap"><b>Simulated transmission of one racetrack at three bus–ring gaps.</b> The racetrack (bend radius 50 µm, 32.8 µm coupler, 400 GHz free spectral range) is the same in <b>a</b>–<b>c</b>; only the gap changes. A wider gap couples the ring more weakly to the bus, so the resonances narrow: the loaded Q is 3.1 × 10³ at 500 nm, 5.0–5.2 × 10³ at 650 nm and 1.3–1.4 × 10⁴ at 800 nm.</figcaption>
+</figure>
+
+<h2 class="ds-h">Coupled double ring</h2>
+<figure class="ds-fig">
+  <div class="ds-row ds-2">
+    <div><p class="ds-t"><b>a</b> Two identical rings</p><img src="{{ '/assets/img/sim-d07.png' | relative_url }}" alt="Simulated transmission of two identical coupled rings: each resonance is a doublet of two equal dips"></div>
+    <div><p class="ds-t"><b>b</b> Second ring detuned by 1%</p><img src="{{ '/assets/img/sim-d09.png' | relative_url }}" alt="Simulated transmission with the second ring detuned by 1 percent: the two dips of each doublet have unequal depth"></div>
+  </div>
+  <figcaption class="pf-cap"><b>Simulated transmission of two coupled rings.</b> Two rings (radius 60 µm, 400 GHz free spectral range) are coupled to each other across a 600 nm gap, and one of them to the bus across a 500 nm gap. <b>a</b>, With identical rings each resonance splits into a doublet 0.16–0.17 nm apart. <b>b</b>, With the free spectral range of the second ring set 1% higher (404 GHz), the two dips of a doublet become unequal.</figcaption>
+</figure>

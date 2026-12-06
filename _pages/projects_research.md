@@ -26,9 +26,9 @@ nav: false
   </div>
 
   <div class="pj-row">
-    <img class="pj-img" src="{{ '/assets/img/project-layout.png' | relative_url }}" alt="Layout of the LIGENTEC SiN tape-out chip">
+    <a class="pj-imglink" href="{{ '/projects/microring-design/' | relative_url }}"><img class="pj-img" src="{{ '/assets/img/project-layout.png' | relative_url }}" alt="Layout of the LIGENTEC SiN tape-out chip"></a>
     <div>
-      <h3 class="pj-t">Design and Simulation of SiN Microring Photon-Pair Sources</h3>
+      <h3 class="pj-t"><a href="{{ '/projects/microring-design/' | relative_url }}">Design and Simulation of SiN Microring Photon-Pair Sources</a></h3>
       <p class="pj-m">KAIST, Q-SPIN Lab · 2026</p>
       <p class="pj-d">Studied spontaneous four-wave mixing in Si₃N₄ microrings and how ring–bus coupling sets the resonance Q and the pair generation rate.</p>
     </div>

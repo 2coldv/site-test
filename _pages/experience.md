@@ -35,7 +35,7 @@ nav_order: 1
     </div>
     <h3 class="ex-title">Photonic Integrated Circuit Design and Tape-Out</h3>
     <p class="ex-org">KAIST, Q-SPIN Lab</p>
-    <p class="ex-desc">Designed single, racetrack and coupled double-ring SiN microrings for photon-pair sources in a LIGENTEC MPW tape-out, and determined the critical-coupling condition of the squeezed-light ring by gap sweeps. <a href="{{ '/projects/microring-design/' | relative_url }}">Project details →</a></p>
+    <p class="ex-desc">Designed single, racetrack and coupled double-ring SiN microrings for photon-pair sources in a LIGENTEC tape-out, and found the critical-coupling gap of the squeezed-light ring by gap sweeps. <a href="{{ '/projects/microring-design/' | relative_url }}">Project details →</a></p>
   </div>
 
   <div class="ex-item">

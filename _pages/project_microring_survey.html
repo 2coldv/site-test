@@ -58,10 +58,6 @@ nav: false
       </svg>
     </div>
   </div>
-  <div class="sv-ctl">
-    <label for="sv-range">Q of signal and idler ÷ Q of pump</label>
-    <input type="range" id="sv-range" min="1" max="8" step="0.05" value="1">
-  </div>
   <figcaption class="pf-cap"><b>a</b>, Each bus touches the ring twice, with a hairpin and a phase shifter in between (AMZI). <b>b</b>, Transmission of each bus, drawn for equal intrinsic loss with the signal and idler critically coupled: the pump dip broadens with the Q ratio. <b>c</b>, Joint spectral intensity and heralded-photon purity, computed from Eq. 3 of Vernon et al. for equal signal and idler Q and a broad pump pulse.</figcaption>
 </figure>
 
@@ -105,23 +101,17 @@ nav: false
     $('sv-p').textContent = (100 * purity(r)).toFixed(1) + '%';
     jsi(r);
   }
-  var range = $('sv-range');
   var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var visible = true, t0 = null, last = 0, hold = 0, PERIOD = 16000;
-  function tick(t) {
-    if (!still && visible && t > hold) {                 // runs by itself; after the slider is moved it waits a moment and carries on from there
-      if (t0 === null) t0 = t - Math.acos(1 - 2 * (range.value - 1) / 7) / (2 * Math.PI) * PERIOD;
-      if (t - last > 45) {
-        last = t;
-        var r = 1 + 7 * (0.5 - 0.5 * Math.cos(2 * Math.PI * (t - t0) / PERIOD));
-        range.value = r; draw(r);
-      }
+  var LO = 1, HI = 8, visible = true, t0 = null, last = 0, PERIOD = 16000;
+  function tick(t) {                                    // sweeps back and forth by itself while the figure is on screen
+    if (visible) {
+      if (t0 === null) t0 = t;
+      if (t - last > 45) { last = t; draw(LO + (HI - LO) * (0.5 - 0.5 * Math.cos(2 * Math.PI * (t - t0) / PERIOD))); }
     }
     requestAnimationFrame(tick);
   }
-  range.addEventListener('input', function () { hold = performance.now() + 2500; t0 = null; draw(+range.value); });
-  if ('IntersectionObserver' in window) new IntersectionObserver(function (e) { visible = e[0].isIntersecting; }).observe(root);
-  draw(+range.value); requestAnimationFrame(tick);
+  if ('IntersectionObserver' in window) new IntersectionObserver(function (en) { visible = en[0].isIntersecting; }).observe(root);
+  if (still) draw(3); else { draw(LO); requestAnimationFrame(tick); }
 })();
 </script>
 {% endraw %}
@@ -186,10 +176,6 @@ nav: false
       </svg>
     </div>
   </div>
-  <div class="sv-ctl">
-    <label for="sq-range">Escape efficiency of signal and idler</label>
-    <input type="range" id="sq-range" min="0.9" max="0.975" step="0.001" value="0.9">
-  </div>
   <figcaption class="pf-cap"><b>a</b>, A principal ring between two interferometer couplers (MZI), with an auxiliary ring behind it. <b>b</b>, Transmission of each bus, drawn for equal intrinsic loss: the pump stays critically coupled, while the signal and idler dips turn broad and shallow as more light escapes (their axis starts at 0.6). <b>c</b>, Lowest noise that loss allows: a fraction 1 − η of shot noise, where η is the escape efficiency.</figcaption>
 </figure>
 
@@ -219,23 +205,17 @@ nav: false
     $('sq-pt').setAttribute('cx', X(e)); $('sq-pt').setAttribute('cy', Y(floor(e)));
     $('sq-vl').setAttribute('x1', X(e)); $('sq-vl').setAttribute('x2', X(e));
   }
-  var range = $('sq-range'), LO = 0.9, HI = 0.975;
   var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var visible = true, t0 = null, last = 0, hold = 0, PERIOD = 16000;
-  function tick(t) {
-    if (!still && visible && t > hold) {                 // runs by itself; after the slider is moved it waits a moment and carries on from there
-      if (t0 === null) t0 = t - Math.acos(1 - 2 * (range.value - LO) / (HI - LO)) / (2 * Math.PI) * PERIOD;
-      if (t - last > 45) {
-        last = t;
-        var e = LO + (HI - LO) * (0.5 - 0.5 * Math.cos(2 * Math.PI * (t - t0) / PERIOD));
-        range.value = e; draw(e);
-      }
+  var LO = 0.9, HI = 0.975, visible = true, t0 = null, last = 0, PERIOD = 16000;
+  function tick(t) {                                    // sweeps back and forth by itself while the figure is on screen
+    if (visible) {
+      if (t0 === null) t0 = t;
+      if (t - last > 45) { last = t; draw(LO + (HI - LO) * (0.5 - 0.5 * Math.cos(2 * Math.PI * (t - t0) / PERIOD))); }
     }
     requestAnimationFrame(tick);
   }
-  range.addEventListener('input', function () { hold = performance.now() + 2500; t0 = null; draw(+range.value); });
   if ('IntersectionObserver' in window) new IntersectionObserver(function (en) { visible = en[0].isIntersecting; }).observe(root);
-  draw(still ? HI : +range.value); if (still) range.value = HI; requestAnimationFrame(tick);
+  if (still) draw(0.975); else { draw(LO); requestAnimationFrame(tick); }
 })();
 </script>
 {% endraw %}

@@ -9,5 +9,7 @@ Jekyll::Hooks.register [:pages, :documents], :post_render do |doc|
   href = "#{base}/assets/css/custom.css?v=#{stamp}"
   # figzoom.js: on phones, tapping a figure opens it enlarged.
   src = "#{base}/assets/js/figzoom.js?v=#{stamp}"
-  doc.output = doc.output.sub("</head>", %(<link rel="stylesheet" href="#{href}">\n<script defer src="#{src}"></script>\n</head>))
+  # notes.css: only on the note pages (front matter "note: true").
+  notes = doc.data['note'] ? %(<link rel="stylesheet" href="#{base}/assets/css/notes.css?v=#{stamp}">\n) : ""
+  doc.output = doc.output.sub("</head>", %(<link rel="stylesheet" href="#{href}">\n#{notes}<script defer src="#{src}"></script>\n</head>))
 end

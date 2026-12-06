@@ -37,7 +37,7 @@ nav: false
   <div class="pj-row">
     <img class="pj-img" src="{{ '/assets/img/project-survey-temp.png' | relative_url }}" alt="Microring light source">
     <div>
-      <h3 class="pj-t">Survey of Microring Quantum Light Sources: Photon Pairs and Squeezed Light</h3>
+      <h3 class="pj-t"><a href="{{ '/projects/microring-survey/' | relative_url }}">Survey of Microring Quantum Light Sources: Photon Pairs and Squeezed Light</a></h3>
       <p class="pj-m">KAIST, Q-SPIN Lab · 2026</p>
       <p class="pj-d">Surveyed microring sources of photon pairs and squeezed light, including dual-AMZI-coupled rings for high-purity pairs.</p>
     </div>

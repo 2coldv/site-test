@@ -734,6 +734,34 @@ ul.ex-desc li + li {
   margin: 0 0 0.4rem;
   font-size: 0.95rem;
 }
+/* Design project, critical-coupling gap: the four steps on the left, the plot on the right. */
+.ds-cc {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  gap: 2.4rem;
+  align-items: center;
+  margin-top: 1rem;
+}
+.post .ds-cc .ds-fig {
+  width: auto;
+  margin: 0;
+}
+.ds-plot svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+@media (min-width: 992px) {
+  .post .ds-cc {
+    width: var(--fig-w);
+  }
+}
+@media (max-width: 767px) {
+  .ds-cc {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.2rem;
+  }
+}
 .ds-t b {
   margin-right: 0.45rem;
 }

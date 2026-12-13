@@ -475,6 +475,28 @@ export const siteTheme = {
         "paddingInline": "max(var(--spacing-1), calc(50% - 450px - var(--spacing-3)))"
       }
     },
+    "top-nav-item": {
+      "base": {
+        "transition": "color 160ms ease",
+        ":hover": {
+          "color": "var(--color-accent)",
+          "backgroundColor": "transparent"
+        }
+      },
+      "selected": {
+        "color": "var(--color-accent)",
+        "backgroundColor": "transparent"
+      }
+    },
+    "top-nav-menu": {
+      "base": {
+        "transition": "color 160ms ease",
+        ":hover": {
+          "color": "var(--color-accent)",
+          "backgroundColor": "transparent"
+        }
+      }
+    },
     "metadata-list-item": {
       "base": {
         "color": "var(--color-text-primary)",

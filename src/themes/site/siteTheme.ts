@@ -43,6 +43,20 @@ export const siteTheme = defineTheme({
         paddingInline: 'max(var(--spacing-1), calc(50% - 450px - var(--spacing-3)))',
       },
     },
+    // Nav links: blue on hover and blue for the page you are on, as on the live site.
+    'top-nav-item': {
+      base: {
+        transition: 'color 160ms ease',
+        ':hover': {color: 'var(--color-accent)', backgroundColor: 'transparent'},
+      },
+      selected: {color: 'var(--color-accent)', backgroundColor: 'transparent'},
+    },
+    'top-nav-menu': {
+      base: {
+        transition: 'color 160ms ease',
+        ':hover': {color: 'var(--color-accent)', backgroundColor: 'transparent'},
+      },
+    },
     // Education and Skills: the label is as dark as the text and a step heavier.
     'metadata-list-item': {
       base: {color: 'var(--color-text-primary)', fontWeight: 'var(--font-weight-medium)'},

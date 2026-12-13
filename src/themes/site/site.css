@@ -584,6 +584,29 @@
     padding-inline: max(var(--spacing-1), calc(50% - 450px - var(--spacing-3)));
   }
 
+  .astryx-top-nav-item {
+    transition: color 160ms ease;
+  }
+
+  .astryx-top-nav-item:hover:where(:not(:disabled,[aria-disabled="true"])) {
+    color: var(--color-accent);
+    background-color: transparent;
+  }
+
+  .astryx-top-nav-item[data-selected="selected"] {
+    color: var(--color-accent);
+    background-color: transparent;
+  }
+
+  .astryx-top-nav-menu {
+    transition: color 160ms ease;
+  }
+
+  .astryx-top-nav-menu:hover:where(:not(:disabled,[aria-disabled="true"])) {
+    color: var(--color-accent);
+    background-color: transparent;
+  }
+
   .astryx-metadata-list-item {
     color: var(--color-text-primary);
     font-weight: var(--font-weight-medium);

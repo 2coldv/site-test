@@ -31,3 +31,11 @@ html {
     --text-heading-3-size: 1.08rem;
   }
 }
+/* The Projects menu is blue on the project pages, like the other links on theirs. */
+body[data-nav='projects'] .astryx-top-nav-menu {
+  color: var(--color-accent);
+}
+/* Projects menu: its two links carry no icon, so the empty icon box is not drawn. */
+[data-astryx-menu-press] > [role='menuitem'] > div:empty {
+  display: none;
+}

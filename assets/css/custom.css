@@ -12,8 +12,8 @@
   --fs-h2: 1.5rem; /* section heading */
   --fs-h3: 1.15rem; /* item title */
   --fs-small: 0.9rem; /* captions and meta lines */
-  /* Text column and the width figures may take on wide screens. */
-  --text-w: 780px;
+  /* Text column and figures share one width on wide screens, so both end at the same right edge. */
+  --text-w: 900px;
   --fig-w: 900px;
 }
 
@@ -37,7 +37,6 @@ strong {
 .post .post-title {
   font-size: var(--fs-title);
   line-height: 1.2;
-  text-wrap: balance;
 }
 .post .post-description {
   font-size: var(--fs-small);
@@ -147,7 +146,7 @@ strong {
   margin: 2.6rem 0 0;
 }
 
-/* Wide screens: everything starts at the same left edge as the nav. Text runs 780px wide, figures use the full 900px. */
+/* Wide screens: everything starts at the same left edge as the nav, and text and figures both run 900px wide. */
 @media (min-width: 992px) {
   .post .post-header,
   .post article {
@@ -167,7 +166,7 @@ strong {
   .post .sv-fig > figcaption {
     max-width: var(--text-w);
   }
-  /* The QFC page lays its sections out in a grid: keep its column at the text width so only the figures run wide. */
+  /* The QFC page lays its sections out in a grid of one column. */
   .post .lg .rp-item {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -252,6 +251,12 @@ strong {
 .post article p.deg {
   color: var(--cap-color);
 }
+/* Wide screens: the photo is raised so that it sits level with the name and the introduction together, not below them. */
+@media (min-width: 768px) {
+  .post .profile.float-right {
+    margin-top: -4.4rem;
+  }
+}
 /* The first section starts below the photo, so its line does not run under it. */
 @media (min-width: 577px) {
   .post:has(.profile) article h2#education {
@@ -292,23 +297,24 @@ strong {
   gap: 0.9rem;
   margin-bottom: 0.8rem;
 }
+/* Logos stand on the page without a tile, in a column of one width so the text beside them lines up.
+   Each logo gives its own width (--w, in the page) so that the three look about equally large: the dense round
+   emblem is the narrowest, the wide wordmark the widest. */
 .ex-logo {
   flex: none;
-  width: 60px;
-  height: 60px;
-  padding: 7px;
-  box-sizing: border-box;
-  background: #fff;
-  border: 1px solid #e2e5ea;
-  border-radius: 14px;
+  width: calc(84px * var(--ex-scale, 1));
+  height: calc(48px * var(--ex-scale, 1));
   display: flex;
   align-items: center;
+  justify-content: flex-start;
+}
+/* The emblem logos (SNU, KHU) sit in the middle of the logo column; the KAIST wordmark fills it. */
+.ex-logo.ex-logo-mid {
   justify-content: center;
 }
 .ex-logo img {
-  max-width: 100%;
-  max-height: 100%;
-  object-fit: contain;
+  width: calc(var(--w, 60px) * var(--ex-scale, 1));
+  height: auto;
 }
 .ex-meta {
   display: flex;
@@ -336,6 +342,22 @@ strong {
 .ex-org {
   margin: 0;
   font-size: var(--fs-small);
+}
+/* Experience: KAIST written out in full on computer screens, as SNU is; phones keep the short name. */
+.ex-org-full,
+.ex-org-short {
+  color: inherit;
+}
+.ex-org-short {
+  display: none;
+}
+@media (max-width: 767.98px) {
+  .ex-org-full {
+    display: none;
+  }
+  .ex-org-short {
+    display: inline;
+  }
 }
 .ex-desc {
   margin: 0.55rem 0 0;
@@ -592,10 +614,7 @@ ul.ex-desc li + li {
     padding: 1.1rem 0;
   }
   .ex-logo {
-    width: 50px;
-    height: 50px;
-    padding: 6px;
-    border-radius: 12px;
+    --ex-scale: 0.84;
   }
   .ex-head {
     gap: 0.75rem;
@@ -719,9 +738,6 @@ ul.ex-desc li + li {
   gap: 1.2rem;
   align-items: start;
 }
-.ds-3 {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-}
 .ds-2 {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
@@ -734,7 +750,7 @@ ul.ex-desc li + li {
   margin: 0 0 0.4rem;
   font-size: 0.95rem;
 }
-/* Design project, critical-coupling gap: the four steps on the left, the plot on the right. */
+/* Design project: steps on the left, a figure on the right. */
 .ds-cc {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
@@ -750,6 +766,76 @@ ul.ex-desc li + li {
   display: block;
   width: 100%;
   height: auto;
+}
+.ds-cc .ds-fig > img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.ds-cc + .ds-fig {
+  margin-top: 2rem;
+}
+/* Design project, critical-coupling gap: the steps, then the sweep and the fit side by side (one under the other on phones). */
+.ds-steps + .ds-fig {
+  margin-top: 1.8rem;
+}
+.ds-plots {
+  gap: 2rem;
+}
+@media (max-width: 767px) {
+  .post .ds-row.ds-plots {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.4rem;
+  }
+  .post .ds-plots .ds-t {
+    font-size: 0.9rem;
+  }
+  .post .ds-plots .ds-t b {
+    margin-right: 0.45rem;
+  }
+}
+/* Design project, gap-sweep table: plain rows, numbers in line, no wider than the text. */
+.ds-tablecard {
+  margin: 1.6rem 0 0;
+  overflow-x: auto;
+}
+.post .ds-tablecard table {
+  width: 100%;
+  max-width: 620px;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+.post .ds-tablecard table th,
+.post .ds-tablecard table td {
+  padding: 0.5rem 1rem 0.5rem 0;
+  border: 0;
+  border-bottom: 1px solid var(--global-divider-color);
+  text-align: left;
+  vertical-align: bottom;
+  white-space: nowrap;
+}
+.post .ds-tablecard table th {
+  font-weight: 500;
+  font-size: 0.9rem;
+  color: var(--global-text-color-light);
+  white-space: normal;
+}
+.post .ds-tablecard table th:last-child,
+.post .ds-tablecard table td:last-child {
+  padding-right: 0;
+}
+.ds-tcap {
+  margin-bottom: 0.4rem;
+}
+@media (max-width: 576px) {
+  .post .ds-tablecard table th,
+  .post .ds-tablecard table td {
+    padding-right: 0.5rem;
+    font-size: 0.82rem;
+  }
+  .post .ds-tablecard table th {
+    font-size: 0.75rem;
+  }
 }
 @media (min-width: 992px) {
   .post .ds-cc {
@@ -959,4 +1045,15 @@ html.fz-frame body {
 .fz-frame .fz-target figcaption,
 .fz-frame .fz-btn {
   display: none !important;
+}
+
+/* Projects menu (wide screens): as wide as its longest entry, so no empty space is left of the right-aligned text. */
+@media (min-width: 576px) {
+  .navbar .dropdown-menu {
+    min-width: 0;
+    width: max-content;
+  }
+  .navbar .dropdown-item {
+    white-space: nowrap;
+  }
 }

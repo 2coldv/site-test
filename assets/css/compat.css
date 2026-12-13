@@ -1,0 +1,72 @@
+/* Figure-heavy pages keep their own HTML and the site's custom.css / notes.css.
+   This file gives that article the base rules it used to get from the al-folio theme,
+   at low priority, so custom.css still decides everything it decided before. */
+:root {
+  --global-bg-color: #ffffff;
+  --global-divider-color: rgba(0, 0, 0, 0.1);
+  --global-card-bg-color: #ffffff;
+  --global-code-bg-color: rgba(31, 95, 209, 0.05);
+  --global-hover-text-color: #ffffff;
+  --global-highlight-color: #b71c1c;
+}
+body {
+  margin: 0;
+  background: #ffffff;
+}
+/* Keep the nav's place while the frame loads, so the article does not jump. */
+#root:empty {
+  min-height: 3.5rem;
+}
+#legacy {
+  width: 100%;
+  max-width: 930px;
+  margin: 2.5rem auto 0;
+  padding: 0 15px;
+  text-align: left;
+  color: var(--global-text-color);
+  font-family: Roboto, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.6;
+}
+@layer legacy-base {
+  #legacy *,
+  #legacy *::before,
+  #legacy *::after {
+    box-sizing: border-box;
+  }
+  #legacy :where(h1, h2, h3, h4) {
+    color: inherit;
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+    font-family: inherit;
+    font-weight: 300;
+    line-height: 1.2;
+  }
+  #legacy :where(h1) { font-size: 2.5rem; }
+  #legacy :where(h2) { font-size: 2rem; }
+  #legacy :where(h3) { font-size: 1.75rem; }
+  #legacy :where(h4) { font-size: 1.5rem; }
+  #legacy :where(p, ol, ul) { margin-top: 0; margin-bottom: 1rem; }
+  #legacy :where(img) { vertical-align: middle; border-style: none; }
+  #legacy :where(figure) { margin: 0 0 1rem; }
+  #legacy :where(sub, sup) { vertical-align: baseline; font-size: 75%; line-height: 0; position: relative; }
+  #legacy :where(sub) { bottom: -0.25em; }
+  #legacy :where(sup) { top: -0.5em; }
+  #legacy :where(button, input, select, textarea) { font-family: inherit; font-size: inherit; line-height: inherit; margin: 0; }
+  #legacy :where(a) { color: var(--global-theme-color); background-color: transparent; text-decoration: none; }
+  #legacy :where(a:hover) { color: var(--global-hover-color); text-decoration: underline; }
+  #legacy :where(p, h1, h2, h3, h4, em, div, li, span, strong) { color: var(--global-text-color); }
+  #legacy :where(.post-description) { margin-bottom: 2rem; font-size: 0.875rem; }
+  #legacy :where(.font-weight-bold) { font-weight: 700; }
+  /* Browser defaults the app's reset clears, which the figures were drawn against. */
+  #legacy :where(ul) { list-style-type: disc; }
+  #legacy :where(ol) { list-style-type: decimal; }
+  #legacy :where(svg) { display: inline; vertical-align: baseline; }
+  #legacy :where(button) { appearance: auto; }
+  #legacy :where(canvas, video) { vertical-align: baseline; }
+  #legacy :where(img) { max-width: none; }
+  #legacy :where(input) { color: #9d968e; }
+  /* A table in one note marks its cells "col", a class the old theme also styled. */
+  #legacy :where(.col) { width: 100%; min-height: 1px; position: relative; flex-grow: 1; flex-basis: 0; max-width: 100%; }
+}

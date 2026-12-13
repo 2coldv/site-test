@@ -1,0 +1,67 @@
+{
+  "research-interests": {
+    "nav": "research",
+    "title": "Research Interests",
+    "notes_css": false
+  },
+  "projects/academic": {
+    "nav": "projects",
+    "title": "Academic projects",
+    "notes_css": false
+  },
+  "projects/qfc": {
+    "nav": "projects",
+    "title": "On-Chip Quantum Frequency Conversion in TFLN-on-SiN Waveguides",
+    "notes_css": false
+  },
+  "projects/microring-design": {
+    "nav": "projects",
+    "title": "Design and Simulation of SiN Microring Photon-Pair Sources",
+    "notes_css": false
+  },
+  "projects/microring-survey": {
+    "nav": "projects",
+    "title": "Survey of Microring Quantum Light Sources: Photon Pairs and Squeezed Light",
+    "notes_css": false
+  },
+  "projects/microring-characterization": {
+    "nav": "projects",
+    "title": "Characterization of SiN Microring Resonators",
+    "notes_css": false
+  },
+  "notes/ring-resonators": {
+    "nav": "notes",
+    "title": "Ring resonators and critical coupling",
+    "notes_css": true
+  },
+  "notes/mzi": {
+    "nav": "notes",
+    "title": "Mach–Zehnder interferometers: MZI and AMZI",
+    "notes_css": true
+  },
+  "notes/squeezed-light": {
+    "nav": "notes",
+    "title": "What is squeezed light? Picture the waves, then write the equations",
+    "notes_css": true
+  },
+  "notes/why-squeezed-light": {
+    "nav": "notes",
+    "title": "Why squeezed light? Catch a gravitational wave",
+    "notes_css": true
+  },
+  "notes/measuring-squeezed-light": {
+    "nav": "notes",
+    "title": "Measuring squeezed light on a chip",
+    "notes_css": true
+  },
+  "notes/quantum-frequency-conversion": {
+    "nav": "notes",
+    "title": "Quantum frequency conversion: how a single photon changes color",
+    "notes_css": true
+  },
+  "notes/lithium-niobate": {
+    "nav": "notes",
+    "title": "Lithium niobate as a χ⁽²⁾ material: x-cut and z-cut",
+    "notes_css": true
+  }
+}
